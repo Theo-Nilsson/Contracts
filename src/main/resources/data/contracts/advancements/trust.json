@@ -1,0 +1,22 @@
+{
+	"parent": "minecraft:adventure/root",
+	"display": {
+		"icon": {
+			"item": "contracts:larprosia"
+		},
+		"title": "I trusted you",
+		"description": "Food of the gods (citation needed)."
+	},
+	"criteria": {
+		"eat": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"items": [
+						"contracts:larprosia"
+					]
+				}
+			}
+		}
+	}
+}

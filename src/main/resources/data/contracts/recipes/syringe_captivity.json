@@ -1,0 +1,15 @@
+{
+	"type": "contracts:syringe_crafting",
+	"ingredients": [
+		{ "item": "contracts:syringe" },
+		{ "item": "minecraft:cobbled_deepslate" },
+		{ "item": "minecraft:iron_ingot" },
+		{ "item": "minecraft:netherite_scrap" }
+	],
+	"result": { "item": "contracts:syringe" },
+	"effect": {
+		"id": "contracts:captivity",
+		"duration": 36000,
+		"amplifier": 0
+	}
+}

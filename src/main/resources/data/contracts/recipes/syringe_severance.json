@@ -1,0 +1,13 @@
+{
+	"type": "contracts:syringe_crafting",
+	"ingredients": [
+		{ "item": "contracts:syringe" },
+		{ "item": "contracts:aether_crystal" }
+	],
+	"result": { "item": "contracts:syringe" },
+	"effect": {
+		"id": "contracts:severance",
+		"duration": 200,
+		"amplifier": 0
+	}
+}

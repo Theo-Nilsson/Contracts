@@ -1,0 +1,16 @@
+{
+	"type": "contracts:scientist_shaped",
+	"pattern": [
+		"  I",
+		" G ",
+		"I  "
+	],
+	"key": {
+		"G": { "item": "minecraft:glass" },
+		"I": { "item": "minecraft:iron_nugget" }
+	},
+	"result": {
+		"item": "contracts:syringe",
+		"count": 3
+	}
+}

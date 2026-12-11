@@ -1,0 +1,15 @@
+{
+	"type": "contracts:scientist_shaped",
+	"pattern": [
+		"GGS",
+		"L  "
+	],
+	"key": {
+		"G": { "item": "minecraft:glass" },
+		"S": { "item": "contracts:syringe" },
+		"L": { "item": "minecraft:stripped_spruce_log" }
+	},
+	"result": {
+		"item": "contracts:syringe_gun"
+	}
+}

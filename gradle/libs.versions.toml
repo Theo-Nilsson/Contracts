@@ -1,0 +1,48 @@
+[versions]
+# The latest versions are available at https://lambdaurora.dev/tools/import_quilt.html
+minecraft = "1.19.2"
+quilt_mappings = "1.19.2+build.21"
+quilt_loader = "0.29.2"
+
+quilted_fabric_api = "4.0.0-beta.30+0.76.0-1.19.2"
+
+cca_version = "5.0.2"
+cca_items = "5.0.1"
+
+origins = "1.7.1+mc.1.19.2"
+apoli = "2.6.1+mc.1.19.2"
+
+trinkets = "3.4.1"
+patchouli = "1.19.2-77-FABRIC"
+reach_entity_attributes = "2.3.0"
+
+mixin_extras = "0.5.5"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+quilt_mappings = { module = "org.quiltmc:quilt-mappings", version.ref = "quilt_mappings" }
+quilt_loader = { module = "org.quiltmc:quilt-loader", version.ref = "quilt_loader" }
+
+quilted_fabric_api = { module = "org.quiltmc.quilted-fabric-api:quilted-fabric-api", version.ref = "quilted_fabric_api" }
+quilted_fabric_api_deprecated = { module = "org.quiltmc.quilted-fabric-api:quilted-fabric-api-deprecated", version.ref = "quilted_fabric_api" }
+
+cca_base = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-base", version.ref = "cca_version" }
+cca_entities = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-entity", version.ref = "cca_version" }
+cca_world = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-world", version.ref = "cca_version" }
+cca_items = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-item", version.ref = "cca_items" }
+
+origins = { module = "io.github.apace100:origins-fabric", version.ref = "origins" }
+apoli = { module = "io.github.apace100:apoli", version.ref = "apoli" }
+
+trinkets = { module = "dev.emi:trinkets", version.ref = "trinkets" }
+patchouli = { module = "vazkii.patchouli:Patchouli", version.ref = "patchouli" }
+reach_entity_attributes = { module = "com.jamieswhiteshirt:reach-entity-attributes", version.ref = "reach_entity_attributes" }
+
+mixin_extras = { module = "io.github.llamalad7:mixinextras-fabric", version.ref = "mixin_extras" }
+
+# If you have multiple similar dependencies, you can declare a dependency bundle and reference it on the build script with "libs.bundles.example".
+[bundles]
+quilted_fabric_api = ["quilted_fabric_api", "quilted_fabric_api_deprecated"]
+
+[plugins]
+quilt_loom = { id = "org.quiltmc.loom", version = "1.0.+" }

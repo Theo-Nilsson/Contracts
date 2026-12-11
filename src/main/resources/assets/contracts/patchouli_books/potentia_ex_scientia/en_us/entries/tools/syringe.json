@@ -1,0 +1,15 @@
+{
+	"name": "The Syringe",
+	"icon": "contracts:syringe",
+	"category": "contracts:tools",
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "The syringe plays a key role in the administration of status effects to friends as well as foes. They can be combined with potions or reagents of different kinds to make them apply different effects upon connection with an entity."
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "contracts:syringe"
+		}
+	]
+}

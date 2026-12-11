@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right_open",
+  "textures": {
+    "bottom": "contracts:block/heavy_door_bottom",
+    "top": "contracts:block/heavy_door_top"
+  }
+}

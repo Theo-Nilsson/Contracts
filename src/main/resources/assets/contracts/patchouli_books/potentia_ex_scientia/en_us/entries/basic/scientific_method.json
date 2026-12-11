@@ -1,0 +1,36 @@
+{
+	"name": "The Scientific Method",
+	"icon": "minecraft:writable_book",
+	"category": "contracts:basic",
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "Welcome, fellow researcher.$(br2)If you're reading this, you've chosen to dedicate yourself to the pursuit of knowledge, the first step to becoming a true scientist. Before you touch a tool, however, you have to understand the way a scientist thinks. Equipment can be crafted, recipes memorized, but they are mere curiosities when you don't know the method."
+		},
+		{
+			"type": "patchouli:text",
+			"title": "Observation",
+			"text": "Every scientific discovery has begun with an observation. You must look at the world carefully before you can explain it. Watch how materials behave, note what changes as conditions change. Pay the most attention to the small things, as they often matter most.$(br2)A scientist who doesn't observe is merely guessing."
+		},
+		{
+			"type": "patchouli:text",
+			"title": "Hypothesis",
+			"text": "Once you have observed something unusual, ask yourself why it happens. Your answer to that is a hypothesis, a proposed explanation that can be tested.$(br2)A good hypothesis should be specific. \"Something strange happens near the crystal\" is not a hypothesis. \"The crystal glows brighter when exposed to moonlight\" is. A hypothesis without experimentation is merely speculation."
+		},
+		{
+			"type": "patchouli:text",
+			"title": "Experimentation",
+			"text": "To test a hypothesis, you must conduct an experiment. This is where many novices falter, for experimentation demands proper equipment. A careless trial with improvised tools produces unreliable results, and unreliable results are worse than none at all.$(br2)In the following chapters, you will learn to craft the equipment that separates a novice tinkerer from a true scientist."
+		},
+		{
+			"type": "patchouli:text",
+			"title": "Recording Your Results",
+			"text": "Every experiment should be recorded, whether it succeeds or fails. Failed experiments are not wasted effort, as they teach you what is not true.$(br2)Reproducibility remains the cornerstone of reliable research. If you cannot repeat a results, you cannot trust it. If others cannot repeat it, they will not believe it."
+		},
+		{
+			"type": "patchouli:text",
+			"title": "A Final Note",
+			"text": "The absence of an explanation does not constitute evidence of impossibility. When you encounter something you cannot explain, don't dismiss it."
+		}
+	]
+}

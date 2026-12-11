@@ -1,0 +1,7 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "contracts:item/syringe_overlay",
+		"layer1": "contracts:item/syringe"
+	}
+}

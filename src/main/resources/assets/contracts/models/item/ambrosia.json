@@ -1,0 +1,7 @@
+{
+  	"parent": "item/generated",
+  	"textures": {
+    	"layer0": "contracts:item/ambrosia",
+		"particle": "contracts:item/aether_shard"
+	}
+}

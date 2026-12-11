@@ -1,0 +1,15 @@
+{
+	"name": "The Syringe Gun",
+	"icon": "contracts:syringe_gun",
+	"category": "contracts:tools",
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "The syringe gun is the most effective way of delivering status effects at range through the firing of syringes. The syringe gun can be loaded with syringes through sneak + right-clicking with syringes in your inventory.$(br2)The primitive nature of the syringe gun prevents several syringes from being loaded at once–this may be changed in future versions."
+		},
+		{
+			"type": "patchouli:crafting",
+			"recipe": "contracts:syringe_gun"
+		}
+	]
+}

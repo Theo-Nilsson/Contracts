@@ -1,0 +1,4 @@
+{
+	"icon": "contracts:gui/slots/soul_catcher",
+	"validator_predicates": ["trinkets:tag"]
+}

@@ -1,0 +1,70 @@
+{
+	"block.contracts.aether_core": "Aether Core",
+	"block.contracts.dimension_door": "Dimension Door",
+	"block.contracts.heavy_door": "Heavy Door",
+	"block.contracts.heavy_door_dull": "Heavy Door",
+	"block.contracts.heavy_door_refined": "Heavy Door",
+	"block.contracts.heavy_door_royal": "Heavy Door",
+	"block.contracts.soul_anchor": "Soul Anchor",
+
+	"consequence.contracts.death": "Instantly kills the signer.",
+	"consequence.contracts.max_health_loss": "Permanently removes two hearts of health from the signer.",
+	"consequence.contracts.random_curse": "Permanently adds a random curse to the signer.",
+	"consequence.contracts.random_curse.msg": "You have been cursed with '%s'.",
+	"consequence.contracts.arm_removal": "Removes an arm from the signer.",
+
+	"curse.contracts.forsaken": "Forsaken",
+	"curse.contracts.forsaken.desc": "Villagers refuse to trade with you.",
+	"curse.contracts.salmonella": "Salmonella",
+	"curse.contracts.salmonella.desc": "Your body has become host to na unwelcome passenger. Food is no longer as nourishing as it once was.",
+	"curse.contracts.unrest": "No Rest for the Wicked",
+	"curse.contracts.unrest.desc": "Beds provide you no rest.",
+	"curse.contracts.withering": "Withering",
+	"curse.contracts.withering.desc": "Your body has begun to wither away, unable to mend even the smallest of wounds. Natural regeneration is no longer possible.",
+
+	"death.attack.backstab": "%1$s was backstabbed by %2$s.",
+	"death.attack.contracts.brutus": "%1$s stood too tall.",
+
+	"effect.contracts.captivity": "Captivity",
+	"effect.contracts.severance": "Severance",
+
+	"enchantment.contracts.throwable": "Throwable",
+
+	"error.contracts.forsaken": "The villagers want nothing to do with you. You are Forsaken.",
+	"error.contracts.teleport": "An overwhelming force severs your connection to your contract.",
+	"error.contracts.unrest": "An unnatural force prevents you from finding rest. You are cursed with No Rest for the Wicked.",
+
+	"gamerule.allowSelfSigning": "Allow self-signing of contracts",
+	"gamerule.disableCaptivity": "Disable Captivity Effect",
+	"gamerule.infiniteContractTeleporting": "Infinite teleporting with contracts",
+
+	"item.contracts.aether_crystal": "Aether Crystal",
+	"item.contracts.ambrosia": "Ambrosia",
+	"item.contracts.brutus": "The Reminisce",
+	"item.contracts.contract": "Contract",
+	"item.contracts.contract.remaining_teleports": "You have %s remaining teleports with this contract.",
+	"item.contracts.elsewhere_sword": "Elsewhere",
+	"item.contracts.elsewhere_sword.ability": "Ability (%s): ",
+	"item.contracts.potentia_ex_scientia": "Potentia ex Scientia",
+	"item.contracts.potentia_ex_scientia.msg": "You feel enlightened.",
+	"item.contracts.ritual_dagger": "Ritual Dagger",
+	"item.contracts.soul": "Soul",
+	"item.contracts.soul_catcher": "Soul Catcher",
+	"item.contracts.soul_contract": "Contract",
+	"item.contracts.soul_contract.bound": "You have successfully bound your soul to this anchor.",
+	"item.contracts.soul_contract.desc": "Bound to a soul anchor",
+	"item.contracts.syringe": "Syringe",
+	"item.contracts.syringe_gun": "Syringe Gun",
+	"item.contracts.syringe_gun.loaded": "Loaded syringe: ",
+
+	"quality.contracts.dull": "Dull",
+	"quality.contracts.refined": "Refined",
+	"quality.contracts.royal": "Royal",
+
+	"trinkets.slot.legs.soul_catcher": "Soul Catcher",
+
+	"grip.forward": "The taller they stand",
+	"grip.reverse": "The harder they fall",
+
+	"unit.seconds": "seconds"
+}

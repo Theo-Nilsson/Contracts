@@ -1,0 +1,86 @@
+{
+	"format_version": "1.9.0",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "contracts:item/syringe_gun",
+		"particle": "contracts:item/syringe_gun"
+	},
+	"elements": [
+		{
+			"from": [7.25, 0, 11],
+			"to": [8.75, 5, 13],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [9, 0, 13]},
+			"faces": {
+				"north": {"uv": [3, 3, 4, 5.5], "texture": "#0"},
+				"east": {"uv": [4, 3, 5, 5.5], "texture": "#0"},
+				"south": {"uv": [5, 3, 6, 5.5], "texture": "#0"},
+				"west": {"uv": [5.5, 0, 6.5, 2.5], "texture": "#0"},
+				"up": {"uv": [6, 2.5, 7, 3.5], "texture": "#0"},
+				"down": {"uv": [6, 3.5, 7, 4.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6.501, 3.801, 0.151],
+			"to": [9.499, 6.799, 11.599],
+			"rotation": {"angle": 0, "axis": "x", "origin": [9, 3.8, 11]},
+			"faces": {
+				"north": {"uv": [3, 5.5, 4.5, 7], "texture": "#0"},
+				"east": {"uv": [0, 0, 5.5, 1.5], "texture": "#0"},
+				"south": {"uv": [4.5, 5.5, 6, 7], "texture": "#0"},
+				"west": {"uv": [0, 1.5, 5.5, 3], "texture": "#0"},
+				"up": {"uv": [0, 3, 1.5, 8.5], "texture": "#0"},
+				"down": {"uv": [1.5, 3, 3, 8.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 3.75, -2.75]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 3.75, -2.75]
+		},
+		"firstperson_righthand": {
+			"translation": [2, 3.75, -5]
+		},
+		"firstperson_lefthand": {
+			"translation": [4.25, 3.75, -5]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [90, -53.75, 90],
+			"translation": [-3.5, 3, 1]
+		},
+		"fixed": {
+			"rotation": [90, 53.75, -90],
+			"translation": [2.75, 3.5, 1]
+		}
+	},
+	"groups": [
+		{
+			"name": "gun",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "handle",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [0]
+				},
+				{
+					"name": "barrel",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [1]
+				}
+			]
+		}
+	]
+}

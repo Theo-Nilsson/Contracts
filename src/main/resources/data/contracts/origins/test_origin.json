@@ -1,0 +1,6 @@
+{
+  "name": "Test",
+  "powers": [
+    "contracts:test_power"
+  ]
+}

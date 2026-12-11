@@ -1,0 +1,15 @@
+{
+	"name": "Research Clearance",
+	"icon": "minecraft:glass_bottle",
+	"category": "contracts:basic",
+	"pages": [
+		{
+			"type": "patchouli:text",
+			"text": "The craft of science isn't something everyone can do. In order to accomplish anything, you need to have a certain level of dedication and knowledge to the craft. The possession of the necessary materials does not guarantee the ability to utilize them."
+		},
+		{
+			"type": "patchouli:text",
+			"text": "Scientific practice requires both knowledge and an understanding of it's application. Understanding the experimental procedure is key. Knowing how to make a proper experiment with controlled variables and limited external interaction is extremely important.$(br2)The acquisition of foundational knowledge is a prerequisite for advanced experimentation."
+		}
+	]
+}

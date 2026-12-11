@@ -1,0 +1,13 @@
+{
+    "type": "origins:active_self",
+    "entity_action": {
+        "type": "origins:execute_command",
+        "command": "say hello"
+    },
+    "condition": {
+        "type": "contracts:contracts_held",
+        "compare_to": 2,
+        "comparison": ">="
+    },
+    "key": "key.origins.primary_active"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "contracts:cargo_ship",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": [],
+      "biome": "minecraft:the_void",
+      "structure_overrides": []
+    }
+  }
+}

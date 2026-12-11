@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "origins": [
+    "contracts:test_origin"
+  ]
+}

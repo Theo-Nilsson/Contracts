@@ -1,0 +1,10 @@
+{
+	"type": "contracts:syringe_mixing",
+	"ingredients": [
+		{ "item": "contracts:syringe" },
+		{ "item": "minecraft:potion" }
+	],
+	"result": {
+		"item": "contracts:syringe"
+	}
+}

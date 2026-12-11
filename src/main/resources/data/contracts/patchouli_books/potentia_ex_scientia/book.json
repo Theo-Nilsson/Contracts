@@ -1,0 +1,10 @@
+{
+	"name": "Potentia ex Scientia",
+	"landing_text": "Knowledge is power",
+	"use_resource_pack": true,
+	"version": 1,
+	"show_progress": false,
+
+	"dont_generate_book": true,
+	"custom_book_item": "contracts:potentia_ex_scientia"
+}
