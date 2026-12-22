@@ -11,6 +11,7 @@ import io.github.theonilsson.contracts.recipe.FoodContractRecipe;
 import io.github.theonilsson.contracts.recipe.ShapedScientistRecipe;
 import io.github.theonilsson.contracts.recipe.SyringeCraftingRecipe;
 import io.github.theonilsson.contracts.recipe.SyringeMixingRecipe;
+import net.minecraft.block.cauldron.CauldronBehavior;
 import net.minecraft.util.Identifier;
 import org.quiltmc.loader.api.ModContainer;
 import org.quiltmc.loader.api.QuiltLoader;
@@ -50,6 +51,8 @@ public class Contracts implements ModInitializer {
 		CreativeBindC2SPacket.register();
 		ShrinkItemStackC2S.register();
 		SignContractC2SPacket.register();
+
+		CauldronBehavior.WATER_CAULDRON_BEHAVIOR.put(ContractsItems.CLOAK, CauldronBehavior.CLEAN_DYEABLE_ITEM);
 	}
 
 	public static Identifier id(String path) {

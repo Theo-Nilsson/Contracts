@@ -1,0 +1,9 @@
+{
+    "type": "origins:modify_xp_gain",
+    "modifier": {
+        "operation": "multiply_total_multiplicative",
+        "value": 1
+    },
+    "name": "Enlightened",
+    "description": "The pursuit of knowledge has paid off. You gain double the amount of XP."
+}

@@ -23,6 +23,10 @@ repositories {
 			includeGroup "com.jamieswhiteshirt"
 		}
 	}
+	maven {
+		name = "Mialee Misc"
+		url = "https://maven.willbl.dev/releases"
+	}
 	maven { url = "https://maven.shedaniel.me/" }
 	maven { url = "https://maven.terraformersmc.com/releases/" }
 	maven { url = "https://api.modrinth.com/maven" }

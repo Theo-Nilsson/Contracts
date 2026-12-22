@@ -15,6 +15,7 @@ apoli = "2.6.1+mc.1.19.2"
 trinkets = "3.4.1"
 patchouli = "1.19.2-77-FABRIC"
 reach_entity_attributes = "2.3.0"
+mialee_misc = "1.0.39"
 
 mixin_extras = "0.5.5"
 
@@ -37,6 +38,7 @@ apoli = { module = "io.github.apace100:apoli", version.ref = "apoli" }
 trinkets = { module = "dev.emi:trinkets", version.ref = "trinkets" }
 patchouli = { module = "vazkii.patchouli:Patchouli", version.ref = "patchouli" }
 reach_entity_attributes = { module = "com.jamieswhiteshirt:reach-entity-attributes", version.ref = "reach_entity_attributes" }
+mialee_misc = { module = "xyz.amymialee:mialeemisc", version.ref = "mialee_misc" }
 
 mixin_extras = { module = "io.github.llamalad7:mixinextras-fabric", version.ref = "mixin_extras" }
 

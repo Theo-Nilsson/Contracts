@@ -1,16 +1,19 @@
 
 package io.github.theonilsson.contracts.item;
 
+import io.github.theonilsson.contracts.Contracts;
+import io.github.theonilsson.contracts.init.ContractsEffects;
+import io.github.theonilsson.contracts.util.AdvancementHelper;
 import net.minecraft.client.item.TooltipContext;
 import net.minecraft.entity.damage.DamageSource;
+import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.nbt.NbtCompound;
+import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.text.MutableText;
 import net.minecraft.text.Text;
-import net.minecraft.util.Formatting;
 import net.minecraft.util.Hand;
 import net.minecraft.util.TypedActionResult;
 import net.minecraft.world.World;
@@ -33,6 +36,12 @@ public class SyringeItem extends Item {
 		if (effect != null) {
 			user.addStatusEffect(effect);
 			user.damage(DamageSource.MAGIC, 2);
+			if (effect.getEffectType() == ContractsEffects.ZOMBIFICATION) {
+				if (world.getServer() != null) {
+					if (AdvancementHelper.hasParentAchievement(world.getServer(), Contracts.id("apotheosis"), (ServerPlayerEntity) user))
+						AdvancementHelper.grantAdvancement(world.getServer(), Contracts.id("apotheosis"), (ServerPlayerEntity) user);
+				}
+			}
 			stack.decrement(1);
 			return TypedActionResult.consume(stack);
 		}

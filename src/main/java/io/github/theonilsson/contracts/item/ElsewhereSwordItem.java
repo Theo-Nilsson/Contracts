@@ -5,7 +5,9 @@ import io.github.theonilsson.contracts.init.ContractsItems;
 import io.github.theonilsson.contracts.parry.ParryManager;
 import io.github.theonilsson.contracts.parry.ParryState;
 import net.minecraft.client.item.TooltipContext;
+import net.minecraft.entity.Entity;
 import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.SwordItem;
@@ -72,6 +74,14 @@ public class ElsewhereSwordItem extends SwordItem {
 			state.startParry();
 		}
 		return super.use(world, user, hand);
+	}
+
+	@Override
+	public void inventoryTick(ItemStack stack, World world, Entity entity, int slot, boolean selected) {
+		world.getOtherEntities(entity, entity.getBoundingBox().expand(10.0D, 10.0D, 10.0D), target -> target instanceof LivingEntity).forEach(target -> {
+			((LivingEntity) target).addStatusEffect(new StatusEffectInstance(ContractsEffects.SEVERANCE, 200, 0, false, false));
+		});
+		super.inventoryTick(stack, world, entity, slot, selected);
 	}
 
 	@Override

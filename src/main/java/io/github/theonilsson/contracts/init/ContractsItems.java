@@ -26,6 +26,7 @@ public class ContractsItems implements Register<Item> {
 	public static final Item AMBROSIA = INSTANCE.register("ambrosia", new Item(new Item.Settings().group(ItemGroup.FOOD).food(AMBROSIA_FOOD)));
 	public static final Item LARPROSIA = INSTANCE.register("larprosia", new LarprosiaItem(new Item.Settings().group(ItemGroup.FOOD).food(new FoodComponent.Builder().build())));
 	public static final Item BRUTUS = INSTANCE.register("brutus", new BrutusDaggerItem(ToolMaterials.NETHERITE, 1, -1.6f, new Item.Settings().maxCount(1).group(ItemGroup.COMBAT).rarity(Rarity.UNCOMMON).fireproof()));
+	public static final Item CLOAK = INSTANCE.register("cloak", new CloakItem(new Item.Settings().maxCount(1)));
 	public static final Item CONTRACT = INSTANCE.register("contract", new ContractItem(new Item.Settings().maxCount(1).group(ItemGroup.TOOLS)));
 	public static final Item ELSEWHERE_SWORD = INSTANCE.register("elsewhere_sword", new ElsewhereSwordItem(ToolMaterials.NETHERITE, new Item.Settings().maxCount(1).group(ItemGroup.COMBAT).rarity(Rarity.UNCOMMON).fireproof()));
 	public static final Item POTENTIA_EX_SCIENTIA = INSTANCE.register("potentia_ex_scientia", new PotentiaExScientiaItem(new Item.Settings().maxCount(1).group(ItemGroup.TOOLS).rarity(Rarity.UNCOMMON).fireproof()));

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "contracts:block/polished_calcite"
+    }
+  }
+}

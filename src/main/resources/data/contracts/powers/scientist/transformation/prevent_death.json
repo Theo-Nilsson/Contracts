@@ -1,0 +1,23 @@
+{
+    "type": "apoli:prevent_death",
+    "condition": {
+        "type": "apoli:command",
+        "command": "execute if entity @e[type=#contracts:ritual_tribute,distance=0.1..8]",
+        "comparison": ">=",
+        "compare_to": 1
+    },
+    "entity_action": {
+        "type": "apoli:and",
+        "actions": [
+            {
+                "type": "apoli:execute_command",
+                "command": "kill @e[type=#contracts:ritual_tribute,distance=0.1..8,sort=nearest,limit=1]"
+            },
+            {
+                "type": "apoli:heal",
+                "amount": 9
+            }
+        ]
+    },
+    "hidden": true
+}

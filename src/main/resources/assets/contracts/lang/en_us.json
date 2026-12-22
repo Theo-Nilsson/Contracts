@@ -5,7 +5,10 @@
 	"block.contracts.heavy_door_dull": "Heavy Door",
 	"block.contracts.heavy_door_refined": "Heavy Door",
 	"block.contracts.heavy_door_royal": "Heavy Door",
+	"block.contracts.polished_calcite": "Polished Calcite",
+	"block.contracts.polished_calcite_bricks": "Polished Calcite Bricks",
 	"block.contracts.soul_anchor": "Soul Anchor",
+	"block.contracts.throne": "Throne of Ascension",
 
 	"consequence.contracts.death": "Instantly kills the signer.",
 	"consequence.contracts.max_health_loss": "Permanently removes two hearts of health from the signer.",
@@ -27,6 +30,7 @@
 
 	"effect.contracts.captivity": "Captivity",
 	"effect.contracts.severance": "Severance",
+	"effect.contracts.zombification": "Zombification",
 
 	"enchantment.contracts.throwable": "Throwable",
 

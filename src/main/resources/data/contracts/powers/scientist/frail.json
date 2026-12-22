@@ -1,0 +1,10 @@
+{
+    "type": "origins:attribute",
+    "modifier": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": -4
+    },
+    "name": "Frail",
+    "description": "You've spent all your time in the pursuit of knowledge, you have no time for physical training. -2 hearts of health."
+}

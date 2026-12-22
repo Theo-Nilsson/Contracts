@@ -1,0 +1,11 @@
+{
+    "type": "origins:fire_projectile",
+    "tag": "{pickup:0b,Syringe:{id:\"contracts:syringe\",Count:1b,tag:{SyringeEffect:{Ambient:0b,ShowIcon:1b,ShowParticles:1b,Duration:400,\"quilt:id\":\"minecraft:poison\",Amplifier:0b}}}}}",
+    "entity_type": "contracts:syringe_projectile",
+    "count": 7,
+    "divergence": 50,
+    "speed": 2,
+    "cooldown": 40,
+    "key": "key.origins.primary_active",
+    "hidden": true
+}

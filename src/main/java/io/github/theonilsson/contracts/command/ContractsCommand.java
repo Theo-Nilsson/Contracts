@@ -37,6 +37,76 @@ public class ContractsCommand {
 				.then(CommandManager.argument("bool", BoolArgumentType.bool()).executes(ContractsCommand::setScientist)))
 			.then(CommandManager.literal("nickname")
 				.then(CommandManager.argument("name", StringArgumentType.string()).executes(ContractsCommand::nickname))));
+		dispatcher.register(CommandManager.literal("whenawa_seyoungboy").executes(context -> { context.getSource().getPlayer().sendMessage(Text.literal("When I was a young boy\n" +
+			"My father took me into the city\n" +
+			"To see a marching band\n" +
+			"He said, \"Son, when you grow up\n" +
+			"Would you be the savior of the broken\n" +
+			"The beaten and the damned?\"\n" +
+			"He said, \"Will you defeat them?\n" +
+			"Your demons, and all the non-believers\n" +
+			"The plans that they have made?\"\n" +
+			"\"Because one day, I'll leave you a phantom\n" +
+			"To lead you in the summer\n" +
+			"To join the black parade\"\n" +
+			"When I was a young boy\n" +
+			"My father took me into the city\n" +
+			"To see a marching band\n" +
+			"He said, \"Son, when you grow up\n" +
+			"Would you be the savior of the broken\n" +
+			"The beaten and the damned?\"\n" +
+			"Sometimes I get the feelin'\n" +
+			"She's watchin' over me\n" +
+			"And other times I feel like I should go\n" +
+			"When through it all, the rise and fall\n" +
+			"The bodies in the streets\n" +
+			"And when you're gone, we want you all to know\n" +
+			"We'll carry on, we'll carry on\n" +
+			"And though you're dead and gone, believe me\n" +
+			"Your memory will carry on, will carry on\n" +
+			"And in my heart, I can't contain it\n" +
+			"The anthem won't explain it\n" +
+			"A world that sends you reelin'\n" +
+			"From decimated dreams\n" +
+			"Your misery and hate will kill us all\n" +
+			"So paint it black and take it back\n" +
+			"And let's shout it loud and clear\n" +
+			"Defiant to the end, we hear the call\n" +
+			"To carry on, we'll carry on\n" +
+			"And though you're dead and gone, believe me\n" +
+			"Your memory will carry on, will carry on\n" +
+			"And though you're broken and defeated\n" +
+			"Your weary widow marches\n" +
+			"On and on, we carry through the fears\n" +
+			"Oh, ah, ha\n" +
+			"Disappointed faces of your peers\n" +
+			"Oh, ah, ha\n" +
+			"Take a look at me, 'cause I could not care at all\n" +
+			"Do or die, you'll never make me\n" +
+			"Because the world will never take my heart\n" +
+			"Go and try, you'll never break me\n" +
+			"We want it all, we wanna play this part\n" +
+			"Won't explain or say I'm sorry\n" +
+			"I'm unashamed, I'm gonna show my scars\n" +
+			"Give a cheer for all the broken\n" +
+			"Listen here, because it's who we are\n" +
+			"Just a man, I'm not a hero\n" +
+			"Just a boy, who had to sing this song\n" +
+			"Just a man, I'm not a hero\n" +
+			"I don't care\n" +
+			"We'll carry on, we'll carry on\n" +
+			"And though you're dead and gone, believe me\n" +
+			"Your memory will carry on, you'll carry on\n" +
+			"And though you're broken and defeated\n" +
+			"Your weary widow marches on\n" +
+			"Do or die, you'll never make me\n" +
+			"Because the world will never take my heart\n" +
+			"Go and try, you'll never break me\n" +
+			"We want it all, we wanna play this part (we'll carry on)\n" +
+			"Do or die, you'll never make me (we'll carry on)\n" +
+			"Because the world will never take my heart (we'll carry on)\n" +
+			"Go and try, you'll never break me (we'll carry on)\n" +
+			"We want it all, we wanna play this part (we'll carry on!)"), false); return 0; } ));
 	}
 
 	private static int amount(CommandContext<ServerCommandSource> context) throws CommandSyntaxException {

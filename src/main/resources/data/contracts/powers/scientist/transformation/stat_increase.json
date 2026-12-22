@@ -1,0 +1,21 @@
+{
+    "type": "origins:attribute",
+    "modifiers": [
+        {
+            "attribute": "minecraft:generic.max_health",
+            "operation": "multiply_base",
+            "value": 2
+        },
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "multiply_base",
+            "value": 1
+        },
+        {
+            "attribute": "minecraft:generic.attack_damage",
+            "operation": "multiply_total",
+            "value": 1
+        }
+    ],
+    "hidden": true
+}

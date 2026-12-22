@@ -1,0 +1,10 @@
+{
+    "name": "Zombified",
+    "icon": "minecraft:rotten_flesh",
+    "description": "An undead, turned by the evil machinations of a mad scientist.",
+    "powers": [
+        "contracts:zombie/burn",
+        "contracts:zombie/hunger"
+    ],
+    "unchoosable": true
+}

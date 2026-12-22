@@ -2,7 +2,6 @@ package io.github.theonilsson.contracts.datagen;
 
 import io.github.theonilsson.contracts.Contracts;
 import io.github.theonilsson.contracts.init.ContractsBlocks;
-import io.github.theonilsson.contracts.init.ContractsItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricModelProvider;
 import net.minecraft.block.Block;
@@ -30,6 +29,32 @@ public class ContractsModelProvider extends FabricModelProvider {
 		registerBlockstateOnly(blockStateModelGenerator, ContractsBlocks.AETHER_CORE, Contracts.id("block/aether_core"));
 		registerBlockstateOnly(blockStateModelGenerator, ContractsBlocks.HEAVY_CORE, new Identifier("block/heavy_core"));
 		blockStateModelGenerator.registerParentedItemModel(ContractsBlocks.HEAVY_CORE, new Identifier("block/heavy_core"));
+		blockStateModelGenerator.registerSimpleCubeAll(ContractsBlocks.POLISHED_CALCITE);
+		blockStateModelGenerator.registerSimpleCubeAll(ContractsBlocks.POLISHED_CALCITE_BRICKS);
+		blockStateModelGenerator.registerAmethyst(ContractsBlocks.SMALL_AETHER_BUD);
+		blockStateModelGenerator.registerAmethyst(ContractsBlocks.MEDIUM_AETHER_BUD);
+		blockStateModelGenerator.registerAmethyst(ContractsBlocks.LARGE_AETHER_BUD);
+		blockStateModelGenerator.registerAmethyst(ContractsBlocks.AETHER_CLUSTER);
+		blockStateModelGenerator.registerParentedItemModel(
+			ContractsBlocks.SMALL_AETHER_BUD, Contracts.id("block/small_aether_bud"));
+		blockStateModelGenerator.registerParentedItemModel(
+			ContractsBlocks.MEDIUM_AETHER_BUD, Contracts.id("block/medium_aether_bud"));
+		blockStateModelGenerator.registerParentedItemModel(
+			ContractsBlocks.LARGE_AETHER_BUD, Contracts.id("block/large_aether_bud"));
+		blockStateModelGenerator.registerParentedItemModel(
+			ContractsBlocks.AETHER_CLUSTER, Contracts.id("block/aether_cluster"));
+		blockStateModelGenerator.blockStateCollector.accept(
+			BlockStateModelGenerator.createStairsBlockState(
+				ContractsBlocks.THRONE,
+				new Identifier("block/sandstone_stairs_inner"),
+				new Identifier("block/sandstone_stairs"),
+				new Identifier("block/sandstone_stairs_outer")
+			)
+		);
+		blockStateModelGenerator.registerParentedItemModel(
+			ContractsBlocks.THRONE,
+			new Identifier("block/sandstone_stairs")
+		);
 	}
 
 	@Override

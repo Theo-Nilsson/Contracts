@@ -1,0 +1,17 @@
+{
+    "name": "Mad Scientist",
+    "description": "The pursuit of knowledge has left your mind tattered.",
+    "powers": [
+        "contracts:scientist/frail",
+        "contracts:scientist/xp",
+        "contracts:scientist/precise",
+        "contracts:scientist/night_vision"
+    ],
+    "upgrades": [
+        {
+            "origin": "contracts:apotheosis",
+            "condition": "contracts:apotheosis",
+            "announcement": "Apotheosis has begun."
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "name": "Apotheosis",
+    "description": "What have you become",
+    "powers": [
+        "contracts:scientist/night_vision",
+        "contracts:scientist/transformation/projectile",
+        "contracts:scientist/transformation/prevent_death",
+        "contracts:scientist/transformation/stat_increase",
+        "contracts:scientist/transformation/shockwave",
+        "contracts:scientist/transformation/buff"
+    ],
+    "unchoosable": true
+}

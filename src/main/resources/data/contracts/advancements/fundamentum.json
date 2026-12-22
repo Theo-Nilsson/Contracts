@@ -1,0 +1,15 @@
+{
+	"parent": "minecraft:adventure/root",
+	"display": {
+		"icon": {
+			"item": "contracts:potentia_ex_scientia"
+		},
+		"title": "I. Fundamentum",
+		"description": "This is only the beginning."
+	},
+	"criteria": {
+		"1": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

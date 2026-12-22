@@ -1,9 +1,12 @@
 package io.github.theonilsson.contracts.entity;
 
 import io.github.theonilsson.contracts.Contracts;
+import io.github.theonilsson.contracts.effect.CaptivityEffect;
+import io.github.theonilsson.contracts.effect.ZombificationEffect;
 import io.github.theonilsson.contracts.init.ContractsEntities;
 import io.github.theonilsson.contracts.init.ContractsItems;
 import io.github.theonilsson.contracts.item.SyringeItem;
+import io.github.theonilsson.contracts.util.AdvancementHelper;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.FlyingItemEntity;
 import net.minecraft.entity.LivingEntity;
@@ -11,6 +14,7 @@ import net.minecraft.entity.projectile.PersistentProjectileEntity;
 import net.minecraft.entity.data.DataTracker;
 import net.minecraft.entity.data.TrackedData;
 import net.minecraft.entity.data.TrackedDataHandlerRegistry;
+import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NbtCompound;
@@ -70,6 +74,16 @@ public class SyringeProjectileEntity extends PersistentProjectileEntity implemen
 		if (!SyringeItem.hasEffect(syringe)) return;
 		Contracts.LOGGER.info("{}", SyringeItem.getEffect(syringe));
 		target.addStatusEffect(SyringeItem.getEffect(syringe));
+		if (SyringeItem.getEffect(syringe).getEffectType() instanceof CaptivityEffect) {
+			if (getServer() == null) return;
+			if (AdvancementHelper.hasParentAchievement(getServer(), Contracts.id("applicatio"), (ServerPlayerEntity) getOwner()))
+				AdvancementHelper.grantAdvancement(getServer(), Contracts.id("applicatio"), (ServerPlayerEntity) getOwner());
+		}
+		if (SyringeItem.getEffect(syringe).getEffectType() instanceof ZombificationEffect) {
+			if (getServer() == null) return;
+			if (AdvancementHelper.hasParentAchievement(getServer(), Contracts.id("apotheosis"), (ServerPlayerEntity) getOwner()))
+				AdvancementHelper.grantAdvancement(getServer(), Contracts.id("apotheosis"), (ServerPlayerEntity) getOwner());
+		}
 	}
 
 	@Override

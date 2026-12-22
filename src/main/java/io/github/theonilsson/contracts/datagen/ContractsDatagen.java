@@ -8,5 +8,6 @@ public class ContractsDatagen implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 		fabricDataGenerator.addProvider(ContractsModelProvider::new);
+		fabricDataGenerator.addProvider(ContractsBlockLootTableProvider::new);
 	}
 }

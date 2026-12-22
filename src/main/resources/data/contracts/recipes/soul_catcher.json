@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" S ",
+		"SsS",
+		" S "
+	],
+	"key": {
+		"S": {
+			"item": "minecraft:stick"
+		},
+		"s": {
+			"item": "minecraft:soul_sand"
+		}
+	},
+	"result": {
+		"item": "contracts:soul_catcher"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"parent": "contracts:transcendentia",
+	"display": {
+		"icon": {
+			"item": "contracts:potentia_ex_scientia"
+		},
+		"title": "IV. Apotheosis",
+		"description": "Your mind is gone. Only it's broken remains are left.",
+		"hidden": true
+	},
+	"criteria": {
+		"1": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

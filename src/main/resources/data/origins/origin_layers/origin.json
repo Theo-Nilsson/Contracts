@@ -1,6 +1,7 @@
 {
-  "replace": false,
-  "origins": [
-    "contracts:test_origin"
-  ]
+	"replace": false,
+	"origins": [
+		"contracts:mad_scientist",
+		"contracts:apotheosis"
+	]
 }

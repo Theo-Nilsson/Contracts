@@ -1,0 +1,21 @@
+{
+	"parent": "contracts:applicatio",
+	"display": {
+		"icon": {
+			"item": "contracts:potentia_ex_scientia"
+		},
+		"title": "III. Transcendentia",
+		"description": "Your mind begins to shatter.",
+		"hidden": true
+	},
+	"criteria": {
+		"1": {
+			"trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                	"type": "minecraft:player"
+                }
+            }
+		}
+	}
+}

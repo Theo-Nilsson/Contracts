@@ -1,0 +1,16 @@
+{
+	"parent": "contracts:fundamentum",
+	"display": {
+		"icon": {
+			"item": "contracts:potentia_ex_scientia"
+		},
+		"title": "II. Applicatio",
+		"description": "Increasingly unsettling.",
+		"hidden": true
+	},
+	"criteria": {
+		"1": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}
