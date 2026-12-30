@@ -20,6 +20,7 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
+import java.util.Objects;
 
 public class SoulContract extends Item {
 
@@ -32,11 +33,14 @@ public class SoulContract extends Item {
 		if (!user.isSneaking()) return TypedActionResult.fail(user.getStackInHand(hand));
 		ItemStack stack = user.getStackInHand(hand);
 		if (!stack.getOrCreateNbt().contains("pos")) return TypedActionResult.fail(stack);
-		if (user.hasStatusEffect(ContractsEffects.SEVERANCE)) return TypedActionResult.fail(stack);
+		if (user.hasStatusEffect(ContractsEffects.SEVERANCE)) {
+			user.sendMessage(Text.translatable("error.contracts.teleport"), true);
+			return TypedActionResult.fail(stack);
+		}
 		if (!world.isClient()) {
 			BlockPos pos = BlockPos.fromLong(stack.getOrCreateSubNbt("pos").getLong("blockPos"));
 			((ServerPlayerEntity) user).teleport(
-				world.getServer().getWorld(RegistryKey.of(Registry.WORLD_KEY, new Identifier(stack.getOrCreateSubNbt("pos").getString("dimension")))),
+				Objects.requireNonNull(world.getServer()).getWorld(RegistryKey.of(Registry.WORLD_KEY, new Identifier(stack.getOrCreateSubNbt("pos").getString("dimension")))),
 				pos.getX() + 0.5,
 				pos.getY() + 1,
 				pos.getZ() + 0.5,

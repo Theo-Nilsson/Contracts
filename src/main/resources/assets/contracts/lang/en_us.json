@@ -10,6 +10,8 @@
 
   "effect.contracts.severance": "Severance",
 
+  "error.contracts.teleport": "An overwhelming force severs your connection to your contract.",
+
   "item.contracts.aether_crystal": "Aether Crystal",
   "item.contracts.contract": "Contract",
   "item.contracts.soul_contract": "Contract",
