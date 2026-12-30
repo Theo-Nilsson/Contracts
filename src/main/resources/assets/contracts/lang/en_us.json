@@ -1,0 +1,17 @@
+{
+  "block.contracts.aether_cluster": "Aether Cluster",
+  "block.contracts.large_aether_bud": "Large Aether Bud",
+  "block.contracts.medium_aether_bud": "Medium Aether Bud",
+  "block.contracts.small_aether_bud": "Small Aether Bud",
+
+  "consequence.contracts.arm_removal": "Permanently removes an arm of the signer.",
+  "consequence.contracts.death": "Instantly kills the signer.",
+  "consequence.contracts.max_health_loss": "Permanently removes two hearts of health from the signer.",
+
+  "effect.contracts.severance": "Severance",
+
+  "item.contracts.aether_crystal": "Aether Crystal",
+  "item.contracts.contract": "Contract",
+  "item.contracts.soul_contract": "Contract",
+  "item.contracts.stamp": "Stamp"
+}

@@ -1,25 +1,28 @@
 {
 	"schema_version": 1,
 	"quilt_loader": {
-		"group": "com.example",
-		"id": "example_mod",
+		"group": "io.github.theonilsson",
+		"id": "contracts",
 		"version": "${version}",
 		"metadata": {
-			"name": "Mod Name",
-			"description": "A short description of your mod.",
+			"name": "Contracts",
+			"description": "Make a deal with the devil",
 			"contributors": {
-				"Your name here": "Owner"
+				"Theo Nilsson": "Owner"
 			},
 			"contact": {
 				"homepage": "https://example.com/",
 				"issues": "https://github.com/QuiltMC/quilt-template-mod/issues",
 				"sources": "https://github.com/QuiltMC/quilt-template-mod"
 			},
-			"icon": "assets/example_mod/icon.png"
+			"icon": "assets/contracts/icon.png",
+			"license": "MPL-2.0"
 		},
 		"intermediate_mappings": "net.fabricmc:intermediary",
 		"entrypoints": {
-			"init": "com.example.example_mod.ExampleMod"
+			"init": "io.github.theonilsson.contracts.Contracts",
+			"client_init": "io.github.theonilsson.contracts.client.ContractsClient",
+			"cardinal-components": "io.github.theonilsson.contracts.init.ContractsComponents"
 		},
 		"depends": [
 			{
@@ -36,5 +39,12 @@
 			}
 		]
 	},
-	"mixin": "example_mod.mixins.json"
+	"mixin": "contracts.mixins.json",
+	"cardinal-components": [
+		"contracts:aether_ward",
+		"contracts:contract",
+		"contracts:debuff",
+		"contracts:mailboxes",
+		"contracts:soulbound"
+	]
 }

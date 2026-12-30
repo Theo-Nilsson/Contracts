@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "contracts:block/aether_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "contracts:block/aether_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "contracts:block/aether_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "contracts:block/aether_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "contracts:block/aether_cluster"
+    },
+    "facing=west": {
+      "model": "contracts:block/aether_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

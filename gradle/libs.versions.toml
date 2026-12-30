@@ -2,9 +2,14 @@
 # The latest versions are available at https://lambdaurora.dev/tools/import_quilt.html
 minecraft = "1.19.2"
 quilt_mappings = "1.19.2+build.21"
-quilt_loader = "0.17.8"
+quilt_loader = "0.29.2"
 
-quilted_fabric_api = "4.0.0-beta.26+0.72.0-1.19.2"
+quilted_fabric_api = "4.0.0-beta.30+0.76.0-1.19.2"
+
+cca_version = "5.0.2"
+cca_item_version = "5.0.1"
+
+mixin_extras = "0.5.5"
 
 [libraries]
 minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
@@ -13,6 +18,13 @@ quilt_loader = { module = "org.quiltmc:quilt-loader", version.ref = "quilt_loade
 
 quilted_fabric_api = { module = "org.quiltmc.quilted-fabric-api:quilted-fabric-api", version.ref = "quilted_fabric_api" }
 quilted_fabric_api_deprecated = { module = "org.quiltmc.quilted-fabric-api:quilted-fabric-api-deprecated", version.ref = "quilted_fabric_api" }
+
+cca_base = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-base", version.ref = "cca_version" }
+cca_entities = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-entity", version.ref = "cca_version" }
+cca_world = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-world", version.ref = "cca_version" }
+cca_item = { module = "dev.onyxstudios.cardinal-components-api:cardinal-components-item", version.ref = "cca_item_version" }
+
+mixin_extras = { module = "io.github.llamalad7:mixinextras-fabric", version.ref = "mixin_extras" }
 
 # If you have multiple similar dependencies, you can declare a dependency bundle and reference it on the build script with "libs.bundles.example".
 [bundles]

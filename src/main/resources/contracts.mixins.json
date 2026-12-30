@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.theonilsson.contracts.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BlockMixin",
+    "BuddingAmethystBlockMixin",
+    "MailboxCloseMixin",
+    "MailboxPlacedMixin",
+    "ServerPlayerEntityMixin"
+  ],
+  "client": [
+    "client.HeldItemRendererMixin",
+    "client.ItemStackMixin",
+    "client.PlayerEntityModelMixin",
+    "client.PlayerEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+	}
+}

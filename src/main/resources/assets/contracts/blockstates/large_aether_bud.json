@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "contracts:block/large_aether_bud",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "contracts:block/large_aether_bud",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "contracts:block/large_aether_bud",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "contracts:block/large_aether_bud",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "contracts:block/large_aether_bud"
+    },
+    "facing=west": {
+      "model": "contracts:block/large_aether_bud",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
